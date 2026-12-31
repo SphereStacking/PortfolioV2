@@ -4,8 +4,8 @@ created: 2026-12-31
 description: 転職して1年、フロントエンドチームのテックリードとして、AIに取って代わられないように自分で動いた年の振り返り。
 draft: false
 icons:
-  - tabler:calendar
-  - tabler:robot
+  - lucide:history
+  - lucide:rocket
 tags:
   - キャリア
   - AI

@@ -56,7 +56,7 @@ export default defineNuxtConfig({
   },
   compatibilityDate: '2025-02-06',
   nitro: {
-    minify: true,
+    minify: false,
   },
   vite: {
     assetsInclude: ['**/*.glsl'],
